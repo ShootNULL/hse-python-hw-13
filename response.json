@@ -1,0 +1,51 @@
+{
+    "data": {
+        "id": "44d88612fea8a8f36de82e1278abb02f",
+        "type": "file",
+        "attributes": {
+            "md5": "44d88612fea8a8f36de82e1278abb02f",
+            "sha1": "3395856ce81f2b7382dee72602f798b642f14140",
+            "sha256": "275a021bbfb648be6c3e4e5f9b3f5c88e9b1f7e2a6f0e6a8d5a1c3f9a8b7c6d5",
+            "size": 68,
+            "type_description": "Text file",
+            "reputation": -10,
+            "last_analysis_date": 1700000000,
+            "last_analysis_stats": {
+                "harmless": 5,
+                "type-unsupported": 0,
+                "suspicious": 2,
+                "confirmed-timeout": 0,
+                "timeout": 0,
+                "failure": 0,
+                "malicious": 62,
+                "undetected": 10
+            },
+            "last_analysis_results": {
+                "Kaspersky": {
+                    "category": "malicious",
+                    "engine_name": "Kaspersky",
+                    "engine_version": "21.3.10.391",
+                    "result": "EICAR-Test-File",
+                    "method": "blacklist",
+                    "engine_update": "20250301"
+                },
+                "Microsoft": {
+                    "category": "malicious",
+                    "engine_name": "Microsoft",
+                    "engine_version": "1.1.24000.5",
+                    "result": "Virus:DOS/EICAR_Test_File",
+                    "method": "blacklist",
+                    "engine_update": "20250301"
+                },
+                "Avast": {
+                    "category": "malicious",
+                    "engine_name": "Avast",
+                    "engine_version": "23.9.0.0",
+                    "result": "EICAR Test-NOT virus",
+                    "method": "blacklist",
+                    "engine_update": "20250301"
+                }
+            }
+        }
+    }
+}
